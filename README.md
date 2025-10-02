@@ -34,10 +34,7 @@
 ## 🔗 Connect With Me  
 
 <p align="center">
-  <a href="https://instagram.com/USERNAME_ANDA" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30" width="40" />
-  </a>
-  <a href="https://www.kaggle.com/USERNAME_ANDA" target="_blank">
+  <a href="https://www.kaggle.com/imadesandikawijaya" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" height="30" width="40" />
   </a>
   <a href="https://www.linkedin.com/in/i-made-sandika-wijaya" target="_blank">
